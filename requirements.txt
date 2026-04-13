@@ -1,0 +1,16 @@
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+rasterio
+opencv-python
+numpy
+matplotlib
+tqdm
+wandb
+scikit-learn
+shapely
+pydensecrf
+# GDAL can be tricky to install via pip on Windows; usually requires conda or wheel files.
+# But I will list it here as requested.
+gdal

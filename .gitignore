@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+data/
+checkpoints/
+*.pth
+*.onnx
+predictions/
+
+# Environments
+venv/
+.env
+.venv
+env/
+ENV/
+
+# Logs and tracking
+logs/
+wandb/
+
+# IDEs
+.vscode/
+.idea/
