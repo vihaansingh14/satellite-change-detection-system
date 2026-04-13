@@ -11,6 +11,10 @@ wandb
 scikit-learn
 shapely
 pydensecrf
+onnxruntime
+# Dev tools
+black
+flake8
 # GDAL can be tricky to install via pip on Windows; usually requires conda or wheel files.
 # But I will list it here as requested.
 gdal

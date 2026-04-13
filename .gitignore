@@ -8,6 +8,8 @@ data/
 checkpoints/
 *.pth
 *.onnx
+*.onnx.data
+models/onnx/
 predictions/
 
 # Environments
@@ -16,6 +18,7 @@ venv/
 .venv
 env/
 ENV/
+current_env.txt
 
 # Logs and tracking
 logs/
@@ -24,3 +27,4 @@ wandb/
 # IDEs
 .vscode/
 .idea/
+.DS_Store
